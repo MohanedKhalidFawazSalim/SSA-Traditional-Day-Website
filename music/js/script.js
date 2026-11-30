@@ -8,11 +8,11 @@ const playlistsData = [
     number: "01",
     title: "محمود عبد العزيز - الأغنية الحديثة",
     shortTitle: "محمود عبد العزيز",
-    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/01-mahmoud-abdel-aziz/",
+    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/01-mahmoud-abdel-aziz/",
     songs: [
-      { title: "الفات زمان", artist: "محمود عبد العزيز", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/01-mahmoud-abdel-aziz/al-fat-zaman.mp3" },
-      { title: "زينوبة", artist: "محمود عبد العزيز", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/01-mahmoud-abdel-aziz/zanouba.mp3" },
-      { title: "خوف الوجع", artist: "محمود عبد العزيز", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/01-mahmoud-abdel-aziz/khawf-al-wajaa.mp3" }
+      { title: "الفات زمان", artist: "محمود عبد العزيز", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/01-mahmoud-abdel-aziz/al-fat-zaman.mp3" },
+      { title: "زينوبة", artist: "محمود عبد العزيز", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/01-mahmoud-abdel-aziz/zanouba.mp3" },
+      { title: "خوف الوجع", artist: "محمود عبد العزيز", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/01-mahmoud-abdel-aziz/khawf-al-wajaa.mp3" }
     ]
   },
   {
@@ -20,16 +20,16 @@ const playlistsData = [
     number: "02",
     title: "تراث كردفان ودارفور وغرب السودان",
     shortTitle: "كردفان ودارفور",
-    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/",
+    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/",
     songs: [
-      { title: "ليمون بارا", artist: "عبد القادر سالم", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/abdel-gadir-salim-lemoun-bara.mp3" },
-      { title: "حلية يا بسامة", artist: "عبد القادر سالم", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/abdel-gadir-salim-hiliya-ya-bassama.mp3" },
-      { title: "زولي هووووي", artist: "عمر إحساس", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/omar-ehsas-zooli-hoy.mp3" },
-      { title: "تراث دارفوري (حمره)", artist: "عمر إحساس", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/omar-ehsas-darfur-hamra.mp3" },
-      { title: "ست الفريق", artist: "عبد الرحمن عبد الله", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/abdel-rahman-abdallah-sit-al-fereeg.mp3" },
-      { title: "شقيش", artist: "عبد الرحمن عبد الله", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/abdel-rahman-abdallah-shageesh.mp3" },
-      { title: "جبل مرة", artist: "خليل إسماعيل", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/khalil-ismail-jabal-marra.mp3" },
-      { title: "بسحروك يا حلوة", artist: "خليل إسماعيل", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/02-kordofan-darfur-tradition/khalil-ismail-bisahrook-ya-helwa.mp3" }
+      { title: "ليمون بارا", artist: "عبد القادر سالم", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/abdel-gadir-salim-lemoun-bara.mp3" },
+      { title: "حلية يا بسامة", artist: "عبد القادر سالم", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/abdel-gadir-salim-hiliya-ya-bassama.mp3" },
+      { title: "زولي هووووي", artist: "عمر إحساس", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/omar-ehsas-zooli-hoy.mp3" },
+      { title: "تراث دارفوري (حمره)", artist: "عمر إحساس", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/omar-ehsas-darfur-hamra.mp3" },
+      { title: "ست الفريق", artist: "عبد الرحمن عبد الله", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/abdel-rahman-abdallah-sit-al-fereeg.mp3" },
+      { title: "شقيش", artist: "عبد الرحمن عبد الله", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/abdel-rahman-abdallah-shageesh.mp3" },
+      { title: "جبل مرة", artist: "خليل إسماعيل", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/khalil-ismail-jabal-marra.mp3" },
+      { title: "بسحروك يا حلوة", artist: "خليل إسماعيل", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/02-kordofan-darfur-tradition/khalil-ismail-bisahrook-ya-helwa.mp3" }
     ]
   },
   {
@@ -37,14 +37,14 @@ const playlistsData = [
     number: "03",
     title: "أغاني الحماسة والتراث الشعبي",
     shortTitle: "الحماسة والتراث",
-    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/03-traditional-hamasa/",
+    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/03-traditional-hamasa/",
     songs: [
-      { title: "أنا ليهم بقول كلام", artist: "خلف الله حمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/03-traditional-hamasa/khalafalla-hamad-ana-lehom-bagool.mp3" },
-      { title: "سنن البرامكة", artist: "خلف الله حمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/03-traditional-hamasa/khalafalla-hamad-sonan-al-baramka.mp3" },
-      { title: "الكنداكة", artist: "خلف الله حمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/03-traditional-hamasa/khalafalla-hamad-al-kandaka.mp3" },
-      { title: "عجبوني الليلة جو", artist: "حمد الريح والمجموعة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/03-traditional-hamasa/hamad-alrayah-ajaboni-al-laila-jo.mp3" },
-      { title: "باصات شندي قامن شايلات الشباب", artist: "البشرى جاد السيد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/03-traditional-hamasa/al-bushra-gad-al-sayed-basaat-shendi.mp3" },
-      { title: "ليه يا وزة ما بتعومي", artist: "البشرى جاد السيد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/03-traditional-hamasa/al-bushra-gad-al-sayed-leeh-ya-wazza.mp3" }
+      { title: "أنا ليهم بقول كلام", artist: "خلف الله حمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/03-traditional-hamasa/khalafalla-hamad-ana-lehom-bagool.mp3" },
+      { title: "سنن البرامكة", artist: "خلف الله حمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/03-traditional-hamasa/khalafalla-hamad-sonan-al-baramka.mp3" },
+      { title: "الكنداكة", artist: "خلف الله حمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/03-traditional-hamasa/khalafalla-hamad-al-kandaka.mp3" },
+      { title: "عجبوني الليلة جو", artist: "حمد الريح والمجموعة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/03-traditional-hamasa/hamad-alrayah-ajaboni-al-laila-jo.mp3" },
+      { title: "باصات شندي قامن شايلات الشباب", artist: "البشرى جاد السيد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/03-traditional-hamasa/al-bushra-gad-al-sayed-basaat-shendi.mp3" },
+      { title: "ليه يا وزة ما بتعومي", artist: "البشرى جاد السيد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/03-traditional-hamasa/al-bushra-gad-al-sayed-leeh-ya-wazza.mp3" }
     ]
   },
   {
@@ -52,14 +52,14 @@ const playlistsData = [
     number: "04",
     title: "الأغاني الوطنية",
     shortTitle: "الأغاني الوطنية",
-    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/04-national-patriotic/",
+    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/04-national-patriotic/",
     songs: [
-      { title: "أنا سوداني", artist: "العطبراوي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/04-national-patriotic/al-atbarawi-ana-soudani.mp3" },
-      { title: "لن أحيد (نحن الشعوب الكادحون)", artist: "العطبراوي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/04-national-patriotic/al-atbarawi-lan-aheed.mp3" },
-      { title: "كانت أيام يا وطني", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/04-national-patriotic/sayed-khalifa-kanat-ayam-ya-watani.mp3" },
-      { title: "مرحبتين بلدنا حبابا", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/04-national-patriotic/sayed-khalifa-marhabtain-baladna.mp3" },
-      { title: "الفارس الجحجاح", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/04-national-patriotic/sayed-khalifa-al-faris-al-jahjah.mp3" },
-      { title: "أرض الحبيب", artist: "الطيب عبد الله", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/04-national-patriotic/al-tayeb-abdallah-ard-al-habib.mp3" }
+      { title: "أنا سوداني", artist: "العطبراوي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/04-national-patriotic/al-atbarawi-ana-soudani.mp3" },
+      { title: "لن أحيد (نحن الشعوب الكادحون)", artist: "العطبراوي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/04-national-patriotic/al-atbarawi-lan-aheed.mp3" },
+      { title: "كانت أيام يا وطني", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/04-national-patriotic/sayed-khalifa-kanat-ayam-ya-watani.mp3" },
+      { title: "مرحبتين بلدنا حبابا", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/04-national-patriotic/sayed-khalifa-marhabtain-baladna.mp3" },
+      { title: "الفارس الجحجاح", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/04-national-patriotic/sayed-khalifa-al-faris-al-jahjah.mp3" },
+      { title: "أرض الحبيب", artist: "الطيب عبد الله", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/04-national-patriotic/al-tayeb-abdallah-ard-al-habib.mp3" }
     ]
   },
   {
@@ -67,21 +67,21 @@ const playlistsData = [
     number: "05",
     title: "رواد العصر الذهبي",
     shortTitle: "رواد العصر الذهبي",
-    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/",
+    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/",
     songs: [
-      { title: "إيكايجلي كمشكا (بالنوبية)", artist: "محمد وردي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/mohammed-wardi-ikajili-kamashka.mp3" },
-      { title: "شجن", artist: "عثمان حسين", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/osman-hussein-shajan.mp3" },
-      { title: "من أجل حبي", artist: "عثمان حسين", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/osman-hussein-min-ajl-hubbi.mp3" },
-      { title: "ود مدني", artist: "محمد الأمين", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/mohammed-al-amin-wad-madani.mp3" },
-      { title: "قمر دورين", artist: "عبد الكريم الكابلي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/abdel-karim-al-kabli-gamar-dowerain.mp3" },
-      { title: "أي صوت زار بالأمس خيالي", artist: "عبد الكريم الكابلي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/abdel-karim-al-kabli-ay-sawten-zar.mp3" },
-      { title: "سال من شعرها الذهب", artist: "صلاح بن البادية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/salah-ibn-al-badiya-sal-min-shaariha.mp3" },
-      { title: "الليلة سار يا عشايا", artist: "صلاح بن البادية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/salah-ibn-al-badiya-al-laila-sar.mp3" },
-      { title: "من طرف الحبيب", artist: "أحمد الجابري", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/ahmed-al-jabri-min-taraf-al-habib.mp3" },
-      { title: "سهرنا الليل", artist: "أبو عركي البخيت", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/abu-araki-al-bakheit-saharna-al-lail.mp3" },
-      { title: "الوصية", artist: "حمد الريح", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/hamad-alrayah-al-wasiya.mp3" },
-      { title: "عافي منك", artist: "عبد الرحيم أرقي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/abdel-rahim-arqi-afi-minnak.mp3" },
-      { title: "نربندي", artist: "سيدي دوشكا", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/05-classic-golden-era/sidi-doushka-narbandi.mp3" }
+      { title: "إيكايجلي كمشكا (بالنوبية)", artist: "محمد وردي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/mohammed-wardi-ikajili-kamashka.mp3" },
+      { title: "شجن", artist: "عثمان حسين", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/osman-hussein-shajan.mp3" },
+      { title: "من أجل حبي", artist: "عثمان حسين", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/osman-hussein-min-ajl-hubbi.mp3" },
+      { title: "ود مدني", artist: "محمد الأمين", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/mohammed-al-amin-wad-madani.mp3" },
+      { title: "قمر دورين", artist: "عبد الكريم الكابلي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/abdel-karim-al-kabli-gamar-dowerain.mp3" },
+      { title: "أي صوت زار بالأمس خيالي", artist: "عبد الكريم الكابلي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/abdel-karim-al-kabli-ay-sawten-zar.mp3" },
+      { title: "سال من شعرها الذهب", artist: "صلاح بن البادية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/salah-ibn-al-badiya-sal-min-shaariha.mp3" },
+      { title: "الليلة سار يا عشايا", artist: "صلاح بن البادية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/salah-ibn-al-badiya-al-laila-sar.mp3" },
+      { title: "من طرف الحبيب", artist: "أحمد الجابري", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/ahmed-al-jabri-min-taraf-al-habib.mp3" },
+      { title: "سهرنا الليل", artist: "أبو عركي البخيت", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/abu-araki-al-bakheit-saharna-al-lail.mp3" },
+      { title: "الوصية", artist: "حمد الريح", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/hamad-alrayah-al-wasiya.mp3" },
+      { title: "عافي منك", artist: "عبد الرحيم أرقي", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/abdel-rahim-arqi-afi-minnak.mp3" },
+      { title: "نربندي", artist: "سيدي دوشكا", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/05-classic-golden-era/sidi-doushka-narbandi.mp3" }
     ]
   },
   {
@@ -89,13 +89,13 @@ const playlistsData = [
     number: "06",
     title: "أصوات نسائية",
     shortTitle: "أصوات نسائية",
-    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/06-female-pioneers/",
+    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/06-female-pioneers/",
     songs: [
-      { title: "يجو عايدين", artist: "عائشة الفلاتية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/06-female-pioneers/aisha-al-falatiya-yigoo-aaydeen.mp3" },
-      { title: "الدار الما داري", artist: "عائشة الفلاتية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/06-female-pioneers/aisha-al-falatiya-al-dar-ma-dari.mp3" },
-      { title: "ألحان الربيع", artist: "عائشة الفلاتية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/06-female-pioneers/aisha-al-falatiya-alhan-al-rabee.mp3" },
-      { title: "في الطيف أو في الصحيان", artist: "البلابل", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/06-female-pioneers/al-balabil-fe-al-teef-aw-fe-al-sahyan.mp3" },
-      { title: "المرسال", artist: "حنان النيل", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/06-female-pioneers/hanan-al-nile-al-mirsal.mp3" }
+      { title: "يجو عايدين", artist: "عائشة الفلاتية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/06-female-pioneers/aisha-al-falatiya-yigoo-aaydeen.mp3" },
+      { title: "الدار الما داري", artist: "عائشة الفلاتية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/06-female-pioneers/aisha-al-falatiya-al-dar-ma-dari.mp3" },
+      { title: "ألحان الربيع", artist: "عائشة الفلاتية", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/06-female-pioneers/aisha-al-falatiya-alhan-al-rabee.mp3" },
+      { title: "في الطيف أو في الصحيان", artist: "البلابل", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/06-female-pioneers/al-balabil-fe-al-teef-aw-fe-al-sahyan.mp3" },
+      { title: "المرسال", artist: "حنان النيل", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/06-female-pioneers/hanan-al-nile-al-mirsal.mp3" }
     ]
   },
   {
@@ -103,15 +103,15 @@ const playlistsData = [
     number: "07",
     title: "الجاز والتجديد",
     shortTitle: "الجاز والتجديد",
-    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/07-jazz-and-modern/",
+    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/07-jazz-and-modern/",
     songs: [
-      { title: "لو تعرف الشوق", artist: "شرحبيل أحمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/07-jazz-and-modern/sharhabil-ahmed-law-taaraf-al-shawg.mp3" },
-      { title: "البهجة في عينيك", artist: "شرحبيل أحمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/07-jazz-and-modern/sharhabil-ahmed-al-bahja-fe-ainaik.mp3" },
-      { title: "المامبو السوداني", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/07-jazz-and-modern/sayed-khalifa-al-mambo-al-soudani.mp3" },
-      { title: "أعلى الجمال تغار منا", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/07-jazz-and-modern/sayed-khalifa-aala-al-gamal-taghar.mp3" },
-      { title: "أودع كيف", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/07-jazz-and-modern/sayed-khalifa-awadaa-keef.mp3" },
-      { title: "كان بدري عليك", artist: "عبد العزيز العميري", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/07-jazz-and-modern/abdel-aziz-el-omeiri-kan-badri-alaik.mp3" },
-      { title: "لو أعيش زول ليهو قيمة", artist: "عبد العزيز العميري", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/07-jazz-and-modern/abdel-aziz-el-omeiri-law-aeesh-zool.mp3" }
+      { title: "لو تعرف الشوق", artist: "شرحبيل أحمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/07-jazz-and-modern/sharhabil-ahmed-law-taaraf-al-shawg.mp3" },
+      { title: "البهجة في عينيك", artist: "شرحبيل أحمد", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/07-jazz-and-modern/sharhabil-ahmed-al-bahja-fe-ainaik.mp3" },
+      { title: "المامبو السوداني", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/07-jazz-and-modern/sayed-khalifa-al-mambo-al-soudani.mp3" },
+      { title: "أعلى الجمال تغار منا", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/07-jazz-and-modern/sayed-khalifa-aala-al-gamal-taghar.mp3" },
+      { title: "أودع كيف", artist: "سيد خليفة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/07-jazz-and-modern/sayed-khalifa-awadaa-keef.mp3" },
+      { title: "كان بدري عليك", artist: "عبد العزيز العميري", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/07-jazz-and-modern/abdel-aziz-el-omeiri-kan-badri-alaik.mp3" },
+      { title: "لو أعيش زول ليهو قيمة", artist: "عبد العزيز العميري", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/07-jazz-and-modern/abdel-aziz-el-omeiri-law-aeesh-zool.mp3" }
     ]
   },
   {
@@ -119,10 +119,10 @@ const playlistsData = [
     number: "08",
     title: "المدائح النبوية",
     shortTitle: "المدائح النبوية",
-    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/08-mdeeh-nabawei/",
+    folder: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/08-mdeeh-nabawei/",
     songs: [
-      { title: "مرحبا بالمصطفى", artist: "خالد الصحافة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/08-mdeeh-nabawei/khalid-al-sahafa-marhaban-bil-mustafa.mp3" },
-      { title: "سمح الوصوف", artist: "خالد الصحافة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/assets/audios/songs/08-mdeeh-nabawei/khalid-al-sahafa-samh-al-wusoof.mp3" }
+      { title: "مرحبا بالمصطفى", artist: "خالد الصحافة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/08-mdeeh-nabawei/khalid-al-sahafa-marhaban-bil-mustafa.mp3" },
+      { title: "سمح الوصوف", artist: "خالد الصحافة", audio: "https://mohanedkhalidfawazsalim.github.io/SSA-Traditional-Day-Songs/audios/songs/08-mdeeh-nabawei/khalid-al-sahafa-samh-al-wusoof.mp3" }
     ]
   }
 ];
