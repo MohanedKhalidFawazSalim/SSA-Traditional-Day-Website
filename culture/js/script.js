@@ -3,11 +3,6 @@
    المحتوى والتفاعلات موجودة هنا، منفصلة عن HTML و CSS.
    ================================================================ */
 
-const welcomeGreetings = [
-  "حبابكم عشرة", "يا مرحب بيكم", "نورتونا", "مرحبتين حبابكم",
-  "أهلين وسهلين", "الدار داركم", "شرفتونا", "انستنا", "حبابك مليون","انست و شرفت","شوب شوب","ديهاني اتا","لوتانينا","كندي","نابياوديا","ماسكا فيونا"
-];
-
 const categoryMeta = {
   history_makers: { title: "شخصيات صنعت التاريخ", tag: "السياسة، التعليم، والرائدات" },
   singers: { title: "مغنين وفنانين", tag: "قفشات ومواقف تضحّك" },
@@ -577,8 +572,6 @@ const appState = {
 const getElement = (id) => document.getElementById(id);
 const dom = {
   screens: document.querySelectorAll(".screen"),
-  welcomeScreen: getElement("screen-welcome"),
-  floatingGreetings: getElement("floating-greetings"),
   bubbleHub: getElement("bubble-hub"),
   bubbleCenter: getElement("bubble-center"),
   bubbleBranches: document.querySelectorAll(".bubble-branch"),
@@ -618,41 +611,6 @@ function navigateToScreen(targetId) {
   if (targetId === "screen-culture-hub") {
     requestAnimationFrame(() => setTimeout(drawHubConnectors, 100));
   }
-}
-
-function createFloatingGreetings() {
-  if (!dom.floatingGreetings) return;
-  dom.floatingGreetings.replaceChildren();
-
-  const lanes = [6, 17, 29, 41, 54, 67, 79, 89, 23];
-  const colorModifiers = ["", "floating-word--gold", "floating-word--terracotta"];
-
-  welcomeGreetings.forEach((phrase, index) => {
-    const wordEl = document.createElement("span");
-    wordEl.className = `floating-word ${colorModifiers[index % colorModifiers.length]}`.trim();
-    wordEl.textContent = phrase;
-    wordEl.style.left = `${lanes[index % lanes.length]}%`;
-    wordEl.style.fontSize = `clamp(1rem, ${1.15 + (index % 4) * .28}vw + .5rem, 2.2rem)`;
-    wordEl.style.animationDuration = `${15 + (index % 5) * 3.2}s`;
-    wordEl.style.animationDelay = `${-(index * 2.1)}s`;
-    wordEl.style.setProperty("--word-opacity", (0.35 + (index % 3) * .16).toFixed(2));
-    wordEl.style.setProperty("--drift-x", `${(index % 2 === 0 ? 1 : -1) * (10 + (index % 3) * 8)}px`);
-    dom.floatingGreetings.appendChild(wordEl);
-  });
-}
-
-function initWelcomeScreen() {
-  createFloatingGreetings();
-  const enterMain = () => {
-    if (appState.currentScreen === "screen-welcome") navigateToScreen("screen-culture-hub");
-  };
-  dom.welcomeScreen.addEventListener("click", enterMain);
-  dom.welcomeScreen.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === " ") {
-      event.preventDefault();
-      enterMain();
-    }
-  });
 }
 
 function initNavigationButtons() {
