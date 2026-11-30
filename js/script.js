@@ -48,6 +48,31 @@
     }
   }
 
+  function createFloatingGreetings() {
+    const container = document.getElementById("floating-greetings");
+    if (!container) return;
+    const phrases = [
+      "حبابكم عشرة", "يا مرحب بيكم", "نورتونا", "مرحبتين حبابكم",
+      "أهلين وسهلين", "الدار داركم", "شرفتونا", "انستنا",
+      "حبابك مليون", "انست و شرفت", "شوب شوب", "كندي"
+    ];
+    const lanes = [6, 17, 29, 41, 54, 67, 79, 89, 23, 35, 63, 82];
+    const colors = ["", "floating-word--gold", "floating-word--terracotta"];
+
+    phrases.forEach((phrase, index) => {
+      const word = document.createElement("span");
+      word.className = `floating-word ${colors[index % colors.length]}`.trim();
+      word.textContent = phrase;
+      word.style.left = `${lanes[index % lanes.length]}%`;
+      word.style.fontSize = `clamp(1rem, ${1.15 + (index % 4) * .28}vw + .5rem, 2.2rem)`;
+      word.style.animationDuration = `${15 + (index % 5) * 3.2}s`;
+      word.style.animationDelay = `${-(index * 2.1)}s`;
+      word.style.setProperty("--word-opacity", (0.35 + (index % 3) * .16).toFixed(2));
+      word.style.setProperty("--drift-x", `${(index % 2 === 0 ? 1 : -1) * (10 + (index % 3) * 8)}px`);
+      container.appendChild(word);
+    });
+  }
+
   function openApp(appName) {
     const isCulture = appName === "culture";
     const frame = isCulture ? cultureFrame : musicFrame;
@@ -104,5 +129,6 @@
     // Use the default warm heritage palette.
   }
   applyTheme(initialTheme === "sudan" ? "sudan" : "default", false);
+  createFloatingGreetings();
   showScreen("screen-welcome");
 })();
